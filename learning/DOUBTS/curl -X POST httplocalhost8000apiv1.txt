@@ -1,0 +1,43 @@
+curl -X POST http://localhost:8000/api/v1/agents/ocr-extraction-agent/execute \
+  -H "Content-Type: application/json" \
+  -d '{
+    "input_data": {
+      "file_id": "file-bb28f792394d428d",
+      "file_type": "image/jpeg",
+      "document_type": "HNB_2",
+      "enable_validation": true,
+      "max_attempts": 3
+    },
+    "pipeline_run_id": "test-run-001"
+  }'
+
+
+
+
+curl -X POST http://localhost:8000/api/v1/agents/ocr-extraction-agent/execute \
+  -H "Content-Type: application/json" \
+  -d '{
+    "input_data": {
+      "file_id": "file-4ba1d12265f64425",
+      "file_type": "image/jpeg",
+      "document_type": "HNB_3",
+      "enable_validation": true,
+      "max_attempts": 3
+    },
+    "pipeline_run_id": "test-run-001"
+  }'
+
+
+curl -X POST http://localhost:8000/api/v1/agents/ocr-extraction-agent/execute \
+  -H "Content-Type: application/json" \
+  -d '{
+    "input_data": {
+      "file_id": "file-ba0b0d0a04c943e0",
+      "file_type": "image/jpeg",
+      "document_type": "HNB_4",
+      "enable_validation": true,
+      "max_attempts": 3
+    },
+    "pipeline_run_id": "test-run-001"
+  }'
+

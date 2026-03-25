@@ -1,0 +1,83 @@
+what are docker hosts ??
+
+ANSWER:
+A Docker host is the machine (physical or virtual) that has the Docker Engine installed and running on it.
+It is the environment where Docker containers are created, run, and managed.
+
+Key points:
+- The Docker host provides the OS kernel that all containers on it share.
+- It runs the Docker daemon (dockerd), which manages images, containers, networks, and volumes.
+- Your laptop, a cloud VM, or a server can all be Docker hosts.
+- Containers run ON the host but are isolated from each other and from the host's filesystem/network (by default).
+
+Simple mental model:
+  Docker Host = the machine running Docker Engine
+  Container   = a lightweight isolated process running inside that host
+
+Example:
+  If you run `docker run nginx` on your laptop,
+  your laptop is the Docker host and nginx runs as a container on it.
+
+CLEARED: 2026-03-24
+
+---
+
+
+what is high availability in engineering ??
+
+ANSWER:
+High Availability (HA) means a system is designed to keep running with minimal downtime,
+even when parts of it fail.
+
+Availability is measured as uptime percentage:
+  99%     ("two nines")   = ~3.6 days downtime/year
+  99.9%   ("three nines") = ~8.7 hours downtime/year
+  99.99%  ("four nines")  = ~52 minutes downtime/year
+  99.999% ("five nines")  = ~5 minutes downtime/year
+
+How it is achieved:
+1. Redundancy       - no single point of failure; if one node dies, another takes over
+2. Failover         - automatic switching to backup when primary fails (e.g. Kubernetes restarts crashed pods)
+3. Load balancing   - traffic spread across multiple instances
+4. Health checks    - system monitors itself and removes unhealthy nodes from rotation
+5. Geo-distribution - replicas in multiple data centers so a regional outage doesn't kill everything
+
+Simple mental model:
+  WITHOUT HA: [Server] fails → system down
+  WITH HA:    [Server1] [Server2] [Server3] → one fails, others keep serving
+
+Related terms:
+  High Availability  = minimize downtime (fast recovery)
+  Fault Tolerance    = zero downtime even during failure (harder, costlier)
+  Disaster Recovery  = how you recover after catastrophic failure
+
+CLEARED: 2026-03-24
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

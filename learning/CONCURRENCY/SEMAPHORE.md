@@ -1,0 +1,1 @@
+**The Bouncer:** A nightclub has a capacity of 50 people. The bouncer at the door keeps a clicker. He clicks for every person entering and stops everyone once the count hits 50. He only lets someone new in when someone else walks out.

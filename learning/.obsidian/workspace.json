@@ -1,0 +1,260 @@
+{
+  "main": {
+    "id": "ef31b428af8e57a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "f831d9cc14d4e4e1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b6f5e83c1a480f79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/03_SERVICES.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03_SERVICES"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8dcc05e54fe60942",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6e19941354ac2ee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b983e7f035690771",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "29a9d6267ee0ae14",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bbdd109d207de05b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ac8c079f991ec1d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "9eb95bb7f156922d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b1ce9bc3bc318f41",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "PLATFORM/NGINX/NGINX.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for NGINX"
+            }
+          },
+          {
+            "id": "ba9d9b8965e54b92",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "PLATFORM/NGINX/LAB-2.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from LAB-2"
+            }
+          },
+          {
+            "id": "caab960235e2e945",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "08e9fb1681382d8b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b61e1f0f8cbfaea2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          },
+          {
+            "id": "a29c0378f14ff64a",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "SpacedRepIcon",
+              "title": "Notes Review Queue"
+            }
+          },
+          {
+            "id": "2da1c794fa836e06",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-spaced-repetition:Review flashcards": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "a29c0378f14ff64a",
+  "lastOpenFiles": [
+    "DOUBTS/curl -X POST httplocalhost8000apiv1.txt",
+    "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/02_SETUP.md",
+    "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/01_INTRO.md",
+    "REST_API/ALEMBIC/03_MIGRATIONS.md",
+    "REST_API/README.md",
+    "REST_API/ALEMBIC/01_INTRO.md",
+    "REST_API/FAST_API/08_MIDDLEWARE.md",
+    "REST_API/FAST_API/07_ASYNC.md",
+    "REST_API/FAST_API/06_DATABASE.md",
+    "REST_API/FAST_API/05_AUTHENTICATION.md",
+    "REST_API/FAST_API/04_DEPENDENCY_INJECTION.md",
+    "REST_API/FAST_API/03_REQUEST_RESPONSE.md",
+    "REST_API/FAST_API/02_ROUTING.md",
+    "REST_API/FAST_API/01_INTRO.md",
+    "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/03_SERVICES.md",
+    "DOUBTS/doubts.txt",
+    "DOUBTS",
+    "New folder",
+    "REST_API/PROJECTS/PROJECT_04_REALTIME_CHAT.md",
+    "REST_API/PROJECTS/PROJECT_04_REALTIME_CHAT.md.tmp.2684.1774364256628",
+    "REST_API/PROJECTS/PROJECT_03_ECOMMERCE_API.md",
+    "REST_API/PROJECTS/PROJECT_02_BLOG_API.md",
+    "REST_API/PROJECTS/PROJECT_01_TODO_API.md",
+    "REST_API/PROJECTS",
+    "REST_API/API_DESIGN/04_ERROR_STANDARDS.md",
+    "REST_API/API_DESIGN/04_ERROR_STANDARDS.md.tmp.2684.1774364141109",
+    "REST_API/API_DESIGN/03_PAGINATION.md",
+    "REST_API/API_DESIGN/03_PAGINATION.md.tmp.2684.1774364121327",
+    "REST_API/API_DESIGN/02_VERSIONING.md",
+    "REST_API/API_DESIGN/01_REST_PRINCIPLES.md",
+    "REST_API/API_DESIGN",
+    "REST_API/ALEMBIC/05_PRODUCTION.md",
+    "REST_API/ALEMBIC/05_PRODUCTION.md.tmp.2684.1774364064975",
+    "REST_API/ALEMBIC/04_ADVANCED.md",
+    "REST_API/ALEMBIC/04_ADVANCED.md.tmp.2684.1774364037576",
+    "REST_API/ALEMBIC/02_SETUP.md",
+    "Untitled 2.canvas",
+    "Untitled 1.canvas",
+    "Pasted image 20251206182801.png",
+    "Pasted image 20260212100022.png",
+    "Pasted image 20260206104048.png",
+    "Pasted image 20260206103754.png",
+    "Pasted image 20260119002120.png",
+    "Pasted image 20260118235749.png",
+    "Pasted image 20260118201004.png",
+    "Pasted image 20260118200353.png",
+    "Pasted image 20260118200259.png",
+    "Pasted image 20260118200048.png",
+    "Untitled.canvas"
+  ]
+}

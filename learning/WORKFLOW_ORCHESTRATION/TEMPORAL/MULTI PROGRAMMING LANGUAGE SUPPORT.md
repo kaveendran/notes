@@ -1,0 +1,3 @@
+One of the benefits of Temporal is that it provides SDKs for several languages and you can use multiple languages in the context of a single Workflow. For example, you might write your Workflow in Python but use Java or TypeScript for an Activity in that workflow.
+
+the workflow defined language worker will look after that  workflow and the activity can be executed by the activity specific  language actually bcz the workers are the one who execute the code here   the orchestration done by the temporal cluster 
