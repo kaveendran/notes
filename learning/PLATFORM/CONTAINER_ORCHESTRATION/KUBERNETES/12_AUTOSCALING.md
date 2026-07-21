@@ -2,12 +2,13 @@
 
 ## Three Types of Autoscaling
 
-| Type | What It Scales | Based On |
-|------|---------------|---------|
-| HPA | Pod replicas (horizontal) | CPU, memory, custom metrics |
-| VPA | Pod CPU/memory requests | Historical usage |
-| Cluster Autoscaler | Nodes | Unschedulable pods |
-| KEDA | Pod replicas | External event sources (queues, etc.) |
+| Type               | What It Scales            | Based On                              |
+| ------------------ | ------------------------- | ------------------------------------- |
+| HPA                | Pod replicas (horizontal) | CPU, memory, custom metrics           |
+| VPA                | Pod CPU/memory requests   | Historical usage                      |
+| Cluster Autoscaler | Nodes                     | Unschedulable pods                    |
+| KEDA               | Pod replicas              | External event sources (queues, etc.) |
+|                    |                           |                                       |
 
 ---
 

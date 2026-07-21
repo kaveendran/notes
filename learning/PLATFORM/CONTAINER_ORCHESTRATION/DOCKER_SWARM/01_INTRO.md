@@ -2,7 +2,9 @@
 
 ## What is Docker Swarm?
 
-Docker Swarm is Docker's **native clustering and orchestration** tool. It turns a pool of Docker hosts into a single virtual Docker host, allowing you to deploy and manage containers across multiple machines as if they were one.
+Docker Swarm is Docker's **native clustering and orchestration** tool. It turns a pool of Docker hosts into a single virtual Docker host, allowing you to deploy and manage containers across multiple machines as if they were one .
+
+what is host :: machines that running docker services 
 
 > Think of it as: Docker Compose for multiple machines.
 
@@ -77,6 +79,11 @@ Service: web (replicas=3)
 ### 4. Stack
 A group of interrelated services that share dependencies — defined in a `docker-compose.yml` file deployed to the swarm.
 
+what is stack ???
+
+set of interconnected services like complete microservices  that need to coordinate together.
+in compose files we define the stack chunks to define the swarm usage 
+
 ### 5. Overlay Network
 A distributed network that connects containers across multiple Docker hosts within the swarm.
 
@@ -97,6 +104,11 @@ Managers use **Raft** to maintain a consistent view of cluster state.
 | 7 | 4 | 3 |
 
 > Best practice: Use 3 or 5 managers. Never use even numbers.
+
+
+? what happen when a manager node dies 
+
+the other nodes will know that ping mechnism failed so they will do the Quorum again and select the leader and work again 
 
 ---
 

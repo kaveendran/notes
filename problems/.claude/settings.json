@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\\" -Directory | Select-Object Name)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\agent_ocr_extraction\\\\\" -Recurse -Depth 3 -File | Where-Object { $_.Extension -in '.yml', '.yaml', '.py', '.java' -and $_.FullName -notmatch '\\\\.venv|__pycache__' } | Select-Object FullName)",
+      "PowerShell(dir -r \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\agent_ocr_extraction\\\\\" -File -Exclude .venv)",
+      "PowerShell(head -50)",
+      "PowerShell(ls -r \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\agent_doc_triage\\\\src\" -Filter \"config.py\")",
+      "PowerShell(ls -r \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\agent_doc_generation\\\\src\" -Filter \"config.py\")",
+      "PowerShell(ls -r \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\agent_cross_validate\\\\src\" -Filter \"config.py\")",
+      "PowerShell(ls -r \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\agent_crib_process\\\\src\" -Filter \"config.py\")",
+      "PowerShell(grep -i config)",
+      "WebSearch",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\sabesonk\\\\Documents\\\\CGEN\\\\HNB\\\\agent_registry\\\\orion-agents\\\\\" -Recurse -Force | Select-Object FullName | head -100)"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# Instructions for AI Agents ## Vault structure - raw/ — original PDF sources. Never edit these. - wiki/ — compiled knowledge pages. Read and write here. - wiki/_index.md — master index of all pages. Always read this first. - Templates/ — note templates. Use these when creating new pages. - Daily Notes/ — daily research log. ## Rules - Always read wiki/_index.md before answering questions - Always use [[wikilinks]] to connect related concepts - Always add frontmatter properties to every note you create or edit - Never delete notes — update them if something is outdated - When creating new pages, always use Templates/Wiki Page.md
+
+
+## Note creation When creating new wiki pages, always read Templates/Wiki Page.md first and follow that exact structure. Fill in frontmatter completely.

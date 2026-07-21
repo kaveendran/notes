@@ -4,24 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "f831d9cc14d4e4e1",
+        "id": "ae70170e6e37bae3",
         "type": "tabs",
         "children": [
           {
-            "id": "b6f5e83c1a480f79",
+            "id": "9b17be1b0aa8eb53",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/03_SERVICES.md",
+                "file": "GRAPH_DB/LABS/02_GRAPH_DATA_MODELS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03_SERVICES"
+              "title": "02_GRAPH_DATA_MODELS"
             }
           }
-        ]
+        ],
+        "stacked": true
       }
     ],
     "direction": "vertical"
@@ -78,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "ac8c079f991ec1d4",
@@ -156,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled.canvas",
+                "file": "DISNY/REQUIREMENTS/MCPS/CLOUD_WATCH.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Untitled"
+              "title": "Outline of CLOUD_WATCH"
             }
           },
           {
@@ -205,47 +206,48 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a29c0378f14ff64a",
+  "active": "9b17be1b0aa8eb53",
   "lastOpenFiles": [
-    "DOUBTS/curl -X POST httplocalhost8000apiv1.txt",
-    "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/02_SETUP.md",
-    "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/01_INTRO.md",
-    "REST_API/ALEMBIC/03_MIGRATIONS.md",
-    "REST_API/README.md",
-    "REST_API/ALEMBIC/01_INTRO.md",
-    "REST_API/FAST_API/08_MIDDLEWARE.md",
-    "REST_API/FAST_API/07_ASYNC.md",
-    "REST_API/FAST_API/06_DATABASE.md",
-    "REST_API/FAST_API/05_AUTHENTICATION.md",
-    "REST_API/FAST_API/04_DEPENDENCY_INJECTION.md",
-    "REST_API/FAST_API/03_REQUEST_RESPONSE.md",
-    "REST_API/FAST_API/02_ROUTING.md",
-    "REST_API/FAST_API/01_INTRO.md",
-    "PLATFORM/CONTAINER_ORCHESTRATION/DOCKER_SWARM/03_SERVICES.md",
-    "DOUBTS/doubts.txt",
-    "DOUBTS",
-    "New folder",
-    "REST_API/PROJECTS/PROJECT_04_REALTIME_CHAT.md",
-    "REST_API/PROJECTS/PROJECT_04_REALTIME_CHAT.md.tmp.2684.1774364256628",
-    "REST_API/PROJECTS/PROJECT_03_ECOMMERCE_API.md",
-    "REST_API/PROJECTS/PROJECT_02_BLOG_API.md",
-    "REST_API/PROJECTS/PROJECT_01_TODO_API.md",
-    "REST_API/PROJECTS",
-    "REST_API/API_DESIGN/04_ERROR_STANDARDS.md",
-    "REST_API/API_DESIGN/04_ERROR_STANDARDS.md.tmp.2684.1774364141109",
-    "REST_API/API_DESIGN/03_PAGINATION.md",
-    "REST_API/API_DESIGN/03_PAGINATION.md.tmp.2684.1774364121327",
-    "REST_API/API_DESIGN/02_VERSIONING.md",
-    "REST_API/API_DESIGN/01_REST_PRINCIPLES.md",
-    "REST_API/API_DESIGN",
-    "REST_API/ALEMBIC/05_PRODUCTION.md",
-    "REST_API/ALEMBIC/05_PRODUCTION.md.tmp.2684.1774364064975",
-    "REST_API/ALEMBIC/04_ADVANCED.md",
-    "REST_API/ALEMBIC/04_ADVANCED.md.tmp.2684.1774364037576",
-    "REST_API/ALEMBIC/02_SETUP.md",
+    "GRAPH_DB/LABS/03_NEO4J_AND_CYPHER.md",
+    "GRAPH_DB/LABS/02_GRAPH_DATA_MODELS.md",
+    "GRAPH_DB/LABS/01_GRAPH_THEORY.md",
+    "GRAPH_DB/LABS/00_CURRICULUM_INDEX.md",
+    "GRAPH_DB/LABS/13_GRAPH_NEURAL_NETWORKS.md",
+    "GRAPH_DB/LABS/12_GRAPH_RAG.md",
+    "GRAPH_DB/LABS/11_COMMUNITY_DETECTION.md",
+    "GRAPH_DB/LABS/10_CENTRALITY_ALGORITHMS.md",
+    "GRAPH_DB/LABS/09_TRAVERSAL_ALGORITHMS.md",
+    "GRAPH_DB/LABS/08_OWL_AND_REASONING.md",
+    "GRAPH_DB/LABS/07_RDF_AND_SPARQL.md",
+    "GRAPH_DB/LABS/06_KNOWLEDGE_GRAPHS.md",
+    "GRAPH_DB/LABS/05_SCHEMA_DESIGN.md",
+    "GRAPH_DB/LABS/04_ADVANCED_CYPHER.md",
+    "ML_MATH/01_LINEAR_ALGEBRA.md",
+    "ML_MATH/00_CURRICULUM.md",
+    "ML_MATH/00_TRANSFORMATION_FRAMEWORK.md",
+    "ML_MATH/LABS/LAB_05_CNN_FROM_SCRATCH.md",
+    "ML_MATH/LABS/LAB_06_MINITRANSFORMER.md.tmp.25996.dddefe7c9de0",
+    "ML_MATH/LABS/LAB_05_CNN_FROM_SCRATCH.md.tmp.25996.99b924bef0ef",
+    "ML_MATH/LABS/LAB_03_OPTIMIZATION_LANDSCAPES.md.tmp.25996.a5469c51e2d1",
+    "ML_MATH/LABS/LAB_04_SVM_AND_KERNELS.md.tmp.25996.1de16e84883c",
+    "ML_MATH/LABS/LAB_02_BACKPROP_FROM_SCRATCH.md.tmp.25996.cd2be321e8b6",
+    "ML_MATH/LABS/LAB_01_NUMPY_LINEAR_ALGEBRA.md.tmp.25996.b319de37dea7",
+    "ML_MATH/LABS/LAB_09_GNN_NODE_CLASSIFICATION.md.tmp.25996.4f868dc4e13d",
+    "ML_MATH/LABS/LAB_08_POLICY_GRADIENT.md.tmp.25996.3fc80c36b0b4",
+    "ML_MATH/LABS/LAB_07_VAE.md.tmp.25996.f1d94ab2b796",
+    "ML_MATH/09_TRANSFORMERS_AND_ATTENTION.md.tmp.25996.1c56585280f3",
+    "ML_MATH/LABS/LAB_04_SVM_AND_KERNELS.md",
+    "ML_MATH/LABS/LAB_02_BACKPROP_FROM_SCRATCH.md",
+    "ML_MATH/LABS/LAB_01_NUMPY_LINEAR_ALGEBRA.md",
+    "ML_MATH/07_NEURAL_NETWORKS_FROM_SCRATCH.md",
+    "ML_MATH/05_STATISTICAL_LEARNING_THEORY.md",
+    "ML_MATH/04_OPTIMIZATION.md",
+    "ML_MATH/03_PROBABILITY_AND_STATISTICS.md",
+    "ML_MATH/02_CALCULUS_AND_AUTODIFF.md",
+    "Pasted image 20251206224125.png",
+    "Pasted image 20251206182801.png",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
-    "Pasted image 20251206182801.png",
     "Pasted image 20260212100022.png",
     "Pasted image 20260206104048.png",
     "Pasted image 20260206103754.png",
@@ -254,7 +256,6 @@
     "Pasted image 20260118201004.png",
     "Pasted image 20260118200353.png",
     "Pasted image 20260118200259.png",
-    "Pasted image 20260118200048.png",
     "Untitled.canvas"
   ]
 }
